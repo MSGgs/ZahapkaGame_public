@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — ZhapkaGame</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="high">
+            <a href="index.html" class="logo">Zahapka<span>Game</span></a>
+            <input class="search" type="search" placeholder="Поиск игр...">
+            <label for="menu-toggle" class="menu-button">☰</label>
+        </div>
+        <input type="checkbox" id="menu-toggle">
+        <nav class="menu">
+            <a href="index.html">Главная</a>
+            <a href="index2.html" class="active">Каталог</a>
+        </nav>
+    </header>
+    <main>
+        <section class="banner page-title">
+            <h1>Каталог игр</h1>
+            <p>Всего игр в магазине: <span>8</span></p>
+        </section>
+        <section class="section">
+            <h2>Все игры</h2>
+            <nav class="genres">
+                <a href="gta6.html">Экшен</a>
+                <a href="witcher3.html">RPG</a>
+                <a href="arma3.html">Симуляторы</a>
+                <a href="squad.html">Шутеры</a>
+                <a href="zomboid.html">Выживание</a>
+                <a href="tlou1.html">Сюжетные</a>
+                <a href="rdr2.html">Вестерн</a>
+            </nav>
+            <div class="catalog" id="games">
+                <article class="card">
+                    <span class="badge">NEW</span>
+                    <a href="gta6.html" class="card-link">
+                        <img src="images/gta6.jpg" alt="Обложка игры GTA 6">
+                        <h3>GTA 6</h3>
+                    </a>
+                    <p class="genre">Экшен / Открытый мир</p>
+                    <p>Возвращение в Вайс-Сити</p>
+                    <div class="price"><span>6 999 ₽</span></div>
+                    <div class="butn"><a href="gta6.html" class="btn">Подробнее</a></div>
+                </article>
+                <article class="card">
+                    <span class="badge">SALE</span>
+                    <a href="arma3.html" class="card-link">
+                        <img src="images/arma3.jpg" alt="Обложка игры Arma 3">
+                        <h3>Arma 3</h3>
+                    </a>
+                    <p class="genre">Военный симулятор</p>
+                    <p>Реалистичная война на огромных картах</p>
+                    <div class="price"><span class="old">2 999 ₽</span><span>1 499 ₽</span></div>
+                    <div class="butn"><a href="arma3.html" class="btn">Подробнее</a></div>
+                </article>
+                <article class="card">
+                    <span class="badge">SALE</span>
+                    <a href="witcher3.html" class="card-link">
+                        <img src="images/witcher3.jpg" alt="Обложка игры Ведьмак 3: Дикая Охота">
+                        <h3>Ведьмак 3: Дикая Охота</h3>
+                    </a>
+                    <p class="genre">RPG</p>
+                    <p>Одна из лучших RPG в истории</p>
+                    <div class="price"><span class="old">2 499 ₽</span><span>1 299 ₽</span></div>
+                    <div class="butn"><a href="witcher3.html" class="btn">Подробнее</a></div>
+                </article>
+                <article class="card">
+                    <span class="badge">ХИТ</span>
+                    <a href="squad.html" class="card-link">
+                        <img src="images/squad.jpg" alt="Обложка игры Squad">
+                        <h3>Squad</h3>
+                    </a>
+                    <p class="genre">Тактический шутер</p>
+                    <p>Командные бои 50 на 50</p>
+                    <div class="price"><span>2 199 ₽</span></div>
+                    <div class="butn"><a href="squad.html" class="btn">Подробнее</a></div>
+                </article>
+                <article class="card">
+                    <span class="badge">ХИТ</span>
+                    <a href="zomboid.html" class="card-link">
+                        <img src="images/zomboid.jpg" alt="Обложка игры Project Zomboid">
+                        <h3>Project Zomboid</h3>
+                    </a>
+                    <p class="genre">Выживание / Песочница</p>
+                    <p>Как долго вы проживёте среди зомби?</p>
+                    <div class="price"><span>599 ₽</span></div>
+                    <div class="butn"><a href="zomboid.html" class="btn">Подробнее</a></div>
+                </article>
+                <article class="card">
+                    <span class="badge">SALE</span>
+                    <a href="tlou1.html" class="card-link">
+                        <img src="images/tlou1.jpg" alt="Обложка игры The Last of Us Part I">
+                        <h3>The Last of Us Part I</h3>
+                    </a>
+                    <p class="genre">Экшен / Сюжетная игра</p>
+                    <p>Джоэл и Элли в разрушенной Америке</p>
+                    <div class="price"><span class="old">3 999 ₽</span><span>2 999 ₽</span></div>
+                    <div class="butn"><a href="tlou1.html" class="btn">Подробнее</a></div>
+                </article>
+                <article class="card">
+                    <span class="badge">ХИТ</span>
+                    <a href="tlou2.html" class="card-link">
+                        <img src="images/tlou2.jpg" alt="Обложка игры The Last of Us Part II">
+                        <h3>The Last of Us Part II</h3>
+                    </a>
+                    <p class="genre">Экшен / Сюжетная игра</p>
+                    <p>История мести с двух сторон</p>
+                    <div class="price"><span>3 499 ₽</span></div>
+                    <div class="butn"><a href="tlou2.html" class="btn">Подробнее</a></div>
+                </article>
+                <article class="card">
+                    <span class="badge">SALE</span>
+                    <a href="rdr2.html" class="card-link">
+                        <img src="images/rdr2.jpg" alt="Обложка игры Red Dead Redemption 2">
+                        <h3>Red Dead Redemption 2</h3>
+                    </a>
+                    <p class="genre">Экшен / Вестерн</p>
+                    <p>Конец эпохи Дикого Запада</p>
+                    <div class="price"><span class="old">3 499 ₽</span><span>1 999 ₽</span></div>
+                    <div class="butn"><a href="rdr2.html" class="btn">Подробнее</a></div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="foot">
+            <div class="block">
+                <h3>ZhapkaGame</h3>
+                <p>Магазин цифровых ключей для ПК и консолей</p>
+            </div>
+            <div class="block">
+                <h3>Разделы</h3>
+                <a href="index.html">Главная</a>
+                <a href="index2.html">Каталог</a>
+                <a href="index.html#reviews">Отзывы</a>
+            </div>
+            <div class="block">
+                <h3>Контакты</h3>
+                <p>+7 (902) 077-76-48</p>
+                <p>info@ZhapkaGame.ru</p>
+            </div>
+            <div class="block">
+                <h3>Соцсети</h3>
+                <a href="https://vk.com" target="_blank">ВКонтакте</a>
+                <a href="https://t.me/Yong_slayer" target="_blank">Telegram</a>
+                <a href="https://github.com/MSGgs" target="_blank">GitHub</a>
+            </div>
+        </div>
+        <div class="copy"><p>© 2026 ZhapkaGame</p></div>
+    </footer>
+</body>
+</html>
