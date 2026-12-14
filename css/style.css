@@ -675,3 +675,31 @@ footer {
         gap: 12px;
     }
 }
+
+/* ===== переключатель языка ===== */
+.lang {
+    display: flex;
+    gap: 5px;
+    margin: 0 20px;
+}
+.lang a {
+    padding: 6px 10px;
+    border: 1px solid grey;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+.lang a:hover {
+    border-color: rgb(200, 30, 30);
+}
+.lang .active {
+    background-color: rgb(200, 30, 30);
+    border-color: rgb(200, 30, 30);
+}
+
+@media (max-width: 600px) {
+    .lang {
+        margin: 0 10px 0 auto;
+    }
+}
